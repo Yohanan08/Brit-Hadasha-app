@@ -350,6 +350,9 @@
       } else if (b.k === 'note') html += `<p class="note blk" data-b="${i}"><span class="tx">${fmt(b.t)}</span></p>`;
       else if (b.k === 'h2') html += `<h2 class="blk" id="s-${i}" data-b="${i}"><span class="tx">${fmt(b.t)}</span></h2>`;
       else if (b.k === 'h3') html += `<h3 class="blk" id="s-${i}" data-b="${i}"><span class="tx">${fmt(b.t)}</span></h3>`;
+      else if (b.k === 'terms') {
+        html += `<div class="terms">${b.cards.map(c => `<section class="term"><div class="term-he" lang="he" dir="rtl">${esc(c.he)}</div><h3 class="term-name">${esc(c.name)}</h3>${c.items.map(([k, v]) => `<p><b>${esc(k)}:</b> ${fmt(v)}</p>`).join('')}</section>`).join('')}</div>`;
+      }
       else if (b.k === 'table') {
         const [head, ...rows] = b.rows;
         html += `<div class="table-wrap"><table><thead><tr>${head.map(c => `<th scope="col">${fmt(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${fmt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;

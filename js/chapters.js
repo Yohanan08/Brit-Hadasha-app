@@ -51,7 +51,9 @@ window.CHAPTERS = [
   { n: 18, tema: 'El Ben Ha Adam vino a salvar', resumen: 'Humildad, la oveja perdida y el perdón sin medida.', ref: '18:11',
     verso: 'Pues el Ben Ha Adam vino a salvar a los perdidos.' },
   { n: 19, tema: 'Desde el principio hasta la regeneración', resumen: 'El pacto matrimonial, los niños y el joven rico camino a Yerushalayim.', ref: '19:26',
-    verso: 'Humanamente, esto es imposible; pero con Elohím todo es posible.' }
+    verso: 'Humanamente, esto es imposible; pero con Elohím todo es posible.' },
+  { n: 20, tema: 'Vino a servir y a dar Su vida en rescate', resumen: 'Los obreros de la viña, la copa y los ciegos de Yerijo.', ref: '20:28',
+    verso: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.' }
 ];
 
 /* Verso del día: una profecía del Tanaj y su cumplimiento en el Mashíaj, uno por capítulo.
@@ -113,5 +115,8 @@ window.VERSOS_DIARIOS = [
     mashiaj: 'יהוה prometió pastorear Él mismo a su rebaño; Yeshúa es ese Pastor que busca a la perdida.' },
   { n: 19, tanajRef: 'Bereshit 2:24', tanaj: 'Por tanto dejará el hombre a su padre y a su madre, y se unirá a su mujer, y serán una sola carne.',
     ref: '19:4–5', texto: '¿No han leído ustedes, que en el principio el Creador los hizo macho y hembra, y que Él dijo: Por eso el hombre dejará a su padre y a su madre para unirse a su mujer, y los dos serán una sola carne?',
-    mashiaj: 'El Creador de Bereshit habla en persona: Yeshúa devuelve el pacto a su diseño original.' }
+    mashiaj: 'El Creador de Bereshit habla en persona: Yeshúa devuelve el pacto a su diseño original.' },
+  { n: 20, tanajRef: 'Yeshayahu 53:11–12', tanaj: 'Por su conocimiento justificará mi Siervo justo a muchos, y llevará las iniquidades de ellos; porque derramó su vida hasta la muerte.',
+    ref: '20:28', texto: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.',
+    mashiaj: 'El Siervo de Yeshayahu es el Ben Ha Adam: el Dueño de la viña sube a Ierushalaim a dar Su vida en rescate por muchos.' }
 ];
