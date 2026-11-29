@@ -53,7 +53,9 @@ window.CHAPTERS = [
   { n: 19, tema: 'Desde el principio hasta la regeneración', resumen: 'El pacto matrimonial, los niños y el joven rico camino a Yerushalayim.', ref: '19:26',
     verso: 'Humanamente, esto es imposible; pero con Elohím todo es posible.' },
   { n: 20, tema: 'Vino a servir y a dar Su vida en rescate', resumen: 'Los obreros de la viña, la copa y los ciegos de Yerijo.', ref: '20:28',
-    verso: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.' }
+    verso: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.' },
+  { n: 21, tema: 'El Rey humilde entra a Su ciudad', resumen: 'Hoshianah, la Casa purificada, la higuera y la piedra angular.', ref: '21:5',
+    verso: '¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!' }
 ];
 
 /* Verso del día: una profecía del Tanaj y su cumplimiento en el Mashíaj, uno por capítulo.
@@ -118,5 +120,8 @@ window.VERSOS_DIARIOS = [
     mashiaj: 'El Creador de Bereshit habla en persona: Yeshúa devuelve el pacto a su diseño original.' },
   { n: 20, tanajRef: 'Yeshayahu 53:11–12', tanaj: 'Por su conocimiento justificará mi Siervo justo a muchos, y llevará las iniquidades de ellos; porque derramó su vida hasta la muerte.',
     ref: '20:28', texto: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.',
-    mashiaj: 'El Siervo de Yeshayahu es el Ben Ha Adam: el Dueño de la viña sube a Ierushalaim a dar Su vida en rescate por muchos.' }
+    mashiaj: 'El Siervo de Yeshayahu es el Ben Ha Adam: el Dueño de la viña sube a Ierushalaim a dar Su vida en rescate por muchos.' },
+  { n: 21, tanajRef: 'Zejaryah 9:9', tanaj: 'Alégrate mucho, hija de Tziyon; da voces de júbilo, hija de Yerushaláyim: he aquí tu Rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno.',
+    ref: '21:4–5', texto: 'Esto sucedió para que se cumpliera lo que había hablado por el profeta: Dile a la hija de Tziyon: ¡Mira! ¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!',
+    mashiaj: 'El Rey que anunció Zejaryah entra a Yerushaláyim: Yeshúa es Adonai mismo que viene a salvar a Su pueblo.' }
 ];
