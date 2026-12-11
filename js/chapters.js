@@ -55,7 +55,9 @@ window.CHAPTERS = [
   { n: 20, tema: 'Vino a servir y a dar Su vida en rescate', resumen: 'Los obreros de la viña, la copa y los ciegos de Yerijo.', ref: '20:28',
     verso: 'Pues el Ben Ha Adam no vino a ser servido, sino a servir; y a dar su vida en rescate por muchos.' },
   { n: 21, tema: 'El Rey humilde entra a Su ciudad', resumen: 'Hoshianah, la Casa purificada, la higuera y la piedra angular.', ref: '21:5',
-    verso: '¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!' }
+    verso: '¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!' },
+  { n: 22, tema: 'El Rey nos pregunta de quién somos', resumen: 'El banquete de bodas, el denario, la resurrección, el mayor mitzvah y el Adón de David.', ref: '22:21',
+    verso: '¡Entonces, den al Emperador lo que es del Emperador, y a Elohím lo que es de Elohím!' }
 ];
 
 /* Verso del día: una profecía del Tanaj y su cumplimiento en el Mashíaj, uno por capítulo.
@@ -123,5 +125,8 @@ window.VERSOS_DIARIOS = [
     mashiaj: 'El Siervo de Yeshayahu es el Ben Ha Adam: el Dueño de la viña sube a Ierushalaim a dar Su vida en rescate por muchos.' },
   { n: 21, tanajRef: 'Zejaryah 9:9', tanaj: 'Alégrate mucho, hija de Tziyon; da voces de júbilo, hija de Yerushaláyim: he aquí tu Rey vendrá a ti, justo y salvador, humilde, y cabalgando sobre un asno.',
     ref: '21:4–5', texto: 'Esto sucedió para que se cumpliera lo que había hablado por el profeta: Dile a la hija de Tziyon: ¡Mira! ¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!',
-    mashiaj: 'El Rey que anunció Zejaryah entra a Yerushaláyim: Yeshúa es Adonai mismo que viene a salvar a Su pueblo.' }
+    mashiaj: 'El Rey que anunció Zejaryah entra a Yerushaláyim: Yeshúa es Adonai mismo que viene a salvar a Su pueblo.' },
+  { n: 22, tanajRef: 'Tehilim 110:1', tanaj: 'Dijo Adonai a mi Adón: Siéntate a mi diestra, hasta que ponga a tus enemigos por estrado de tus pies.',
+    ref: '22:44', texto: 'Elohím dijo a mi MarYah Adonái, “Siéntate aquí a mi diestra, hasta que ponga a tus enemigos por estrado de tus pies”.',
+    mashiaj: 'David llama Adón a su descendiente: Yeshúa es el Ben David y, a la vez, el Adón de David, MarYah manifestado en carne.' }
 ];
