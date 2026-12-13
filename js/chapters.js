@@ -57,7 +57,9 @@ window.CHAPTERS = [
   { n: 21, tema: 'El Rey humilde entra a Su ciudad', resumen: 'Hoshianah, la Casa purificada, la higuera y la piedra angular.', ref: '21:5',
     verso: '¡He aquí Tu Rey viene a ti, montado humildemente en un pollino, hijo de asna!' },
   { n: 22, tema: 'El Rey nos pregunta de quién somos', resumen: 'El banquete de bodas, el denario, la resurrección, el mayor mitzvah y el Adón de David.', ref: '22:21',
-    verso: '¡Entonces, den al Emperador lo que es del Emperador, y a Elohím lo que es de Elohím!' }
+    verso: '¡Entonces, den al Emperador lo que es del Emperador, y a Elohím lo que es de Elohím!' },
+  { n: 23, tema: 'Un solo Maestro y un Rey que llora por Su ciudad', resumen: 'Un solo Rabí, los ayes a la hipocresía y el lamento por Yerushaláyim.', ref: '23:10',
+    verso: 'Ni deben dejar que los llamen guías, porque ustedes tienen un Guía, ¡y es el Mashíaj!' }
 ];
 
 /* Verso del día: una profecía del Tanaj y su cumplimiento en el Mashíaj, uno por capítulo.
@@ -128,5 +130,8 @@ window.VERSOS_DIARIOS = [
     mashiaj: 'El Rey que anunció Zejaryah entra a Yerushaláyim: Yeshúa es Adonai mismo que viene a salvar a Su pueblo.' },
   { n: 22, tanajRef: 'Tehilim 110:1', tanaj: 'Dijo Adonai a mi Adón: Siéntate a mi diestra, hasta que ponga a tus enemigos por estrado de tus pies.',
     ref: '22:44', texto: 'Elohím dijo a mi MarYah Adonái, “Siéntate aquí a mi diestra, hasta que ponga a tus enemigos por estrado de tus pies”.',
-    mashiaj: 'David llama Adón a su descendiente: Yeshúa es el Ben David y, a la vez, el Adón de David, MarYah manifestado en carne.' }
+    mashiaj: 'David llama Adón a su descendiente: Yeshúa es el Ben David y, a la vez, el Adón de David, MarYah manifestado en carne.' },
+  { n: 23, tanajRef: 'Tehilim 118:26', tanaj: 'Bendito el que viene en el Nombre de Adonai; desde la casa de Adonai los bendecimos.',
+    ref: '23:39', texto: 'Pues te digo, que desde ahora tú no me verás más hasta que digas con verdadero arrepentimiento: Baruj haba beshem Adonai.',
+    mashiaj: 'El Rey que llora por Yerushaláyim es el que viene en el Nombre de Adonai: Yeshúa es Adonai manifestado, y Su pueblo lo recibirá con el Baruj haba.' }
 ];

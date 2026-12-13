@@ -1,5 +1,5 @@
 /* Service worker: guarda la app y todos los capítulos para leer sin conexión */
-const VERSION = 'bh-mateo-v10';
+const VERSION = 'bh-mateo-v11';
 const SHELL = [
   './',
   'index.html',
@@ -49,7 +49,8 @@ const SHELL = [
   'data/mateo-19.json',
   'data/mateo-20.json',
   'data/mateo-21.json',
-  'data/mateo-22.json'
+  'data/mateo-22.json',
+  'data/mateo-23.json'
 ];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
