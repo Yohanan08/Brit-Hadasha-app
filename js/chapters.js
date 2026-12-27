@@ -59,7 +59,9 @@ window.CHAPTERS = [
   { n: 22, tema: 'El Rey nos pregunta de quién somos', resumen: 'El banquete de bodas, el denario, la resurrección, el mayor mitzvah y el Adón de David.', ref: '22:21',
     verso: '¡Entonces, den al Emperador lo que es del Emperador, y a Elohím lo que es de Elohím!' },
   { n: 23, tema: 'Un solo Maestro y un Rey que llora por Su ciudad', resumen: 'Un solo Rabí, los ayes a la hipocresía y el lamento por Yerushaláyim.', ref: '23:10',
-    verso: 'Ni deben dejar que los llamen guías, porque ustedes tienen un Guía, ¡y es el Mashíaj!' }
+    verso: 'Ni deben dejar que los llamen guías, porque ustedes tienen un Guía, ¡y es el Mashíaj!' },
+  { n: 24, tema: 'El que salió del Templo volverá en las nubes', resumen: 'Los dolores de parto, el gran shofar, la higuera, los días de Noaj y el siervo fiel.', ref: '24:35',
+    verso: 'El Cielo y la tierra pasarán, pero mis palabras no pasarán.' }
 ];
 
 /* Verso del día: una profecía del Tanaj y su cumplimiento en el Mashíaj, uno por capítulo.
@@ -133,5 +135,8 @@ window.VERSOS_DIARIOS = [
     mashiaj: 'David llama Adón a su descendiente: Yeshúa es el Ben David y, a la vez, el Adón de David, MarYah manifestado en carne.' },
   { n: 23, tanajRef: 'Tehilim 118:26', tanaj: 'Bendito el que viene en el Nombre de Adonai; desde la casa de Adonai los bendecimos.',
     ref: '23:39', texto: 'Pues te digo, que desde ahora tú no me verás más hasta que digas con verdadero arrepentimiento: Baruj haba beshem Adonai.',
-    mashiaj: 'El Rey que llora por Yerushaláyim es el que viene en el Nombre de Adonai: Yeshúa es Adonai manifestado, y Su pueblo lo recibirá con el Baruj haba.' }
+    mashiaj: 'El Rey que llora por Yerushaláyim es el que viene en el Nombre de Adonai: Yeshúa es Adonai manifestado, y Su pueblo lo recibirá con el Baruj haba.' },
+  { n: 24, tanajRef: 'Daniel 7:13–14', tanaj: 'He aquí, con las nubes del cielo venía uno como Ben Adam; y le fue dado dominio, kavod y reino, para que todos los pueblos le sirvieran.',
+    ref: '24:30', texto: 'Y ellos verán al Ben Ha Adam viniendo en las nubes del cielo con tremendo poder y gloria.',
+    mashiaj: 'Solo Adonai cabalga sobre las nubes: Yeshúa es el Ben Ha Adam que vio Daniel, Adonai manifestado en carne, y Su Reino no tendrá fin.' }
 ];
